@@ -1,0 +1,14 @@
+model,organization,publication_date,parameters,training_compute_flop,epoch_confidence,source_url,notes
+AlexNet,University of Toronto,2012-09-30,60000000,4.7e+17,Confident,https://epoch.ai/data/notable_ai_models.csv,"Also listed for context; Era 1a uses ImageNet error, not this compute figure. Epoch link field: NeurIPS 2012 paper."
+Transformer,"Google Research, Google Brain",2017-06-12,213000000,7.4245248e+18,Confident,https://epoch.ai/data/notable_ai_models.csv,"Vaswani et al., Attention Is All You Need. Paper: https://proceedings.neurips.cc/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf"
+GPT-1,OpenAI,2018-06-01,117000000,1.7578125e+19,Likely,https://epoch.ai/data/notable_ai_models.csv,Epoch link: https://openai.com/blog/language-unsupervised/
+BERT-Large,Google,2018-10-11,340000000,2.85e+20,Confident,https://epoch.ai/data/notable_ai_models.csv,Paper: https://arxiv.org/abs/1810.04805
+GPT-2 (1.5B),OpenAI,2019-02-14,1500000000,1.920000000001e+21,Speculative,https://epoch.ai/data/notable_ai_models.csv,Parameters are the official 1.5B figure. Training compute is tagged Speculative by Epoch AI — do not treat the FLOP number as a precise official disclosure. Paper: https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf
+RoBERTa Large,"Facebook, University of Washington",2019-07-01,355000000,8.5067e+21,Confident,https://epoch.ai/data/notable_ai_models.csv,Paper: https://arxiv.org/abs/1907.11692
+T5-11B,Google,2019-10-23,11000000000,3.3e+22,Confident,https://epoch.ai/data/notable_ai_models.csv,Paper: https://arxiv.org/abs/1910.10683
+GPT-3 175B (davinci),OpenAI,2020-05-28,174600000000,3.14e+23,Confident,https://epoch.ai/data/notable_ai_models.csv,Paper: https://arxiv.org/abs/2005.14165
+Gopher (280B),DeepMind,2021-12-08,280000000000,6.31e+23,Confident,https://epoch.ai/data/notable_ai_models.csv,Paper: https://arxiv.org/abs/2112.11446. Organization as in Epoch; confirm on the paper if needed.
+InstructGPT 175B,OpenAI,2022-01-27,175000000000,3.19181e+23,Confident,https://epoch.ai/data/notable_ai_models.csv,"Paper: https://arxiv.org/abs/2203.02155. Close in compute to GPT-3; included as the alignment/finetune milestone, not as a big compute jump."
+LaMDA,Google,2022-02-10,137000000000,3.55e+23,Confident,https://epoch.ai/data/notable_ai_models.csv,Paper: https://arxiv.org/abs/2201.08239
+Chinchilla,DeepMind,2022-03-29,70000000000,5.76e+23,Confident,https://epoch.ai/data/notable_ai_models.csv,Paper: https://arxiv.org/abs/2203.15556
+PaLM (540B),Google,2022-04-04,540350000000,2.5272e+24,Confident,https://epoch.ai/data/notable_ai_models.csv,Paper: https://arxiv.org/abs/2204.02311

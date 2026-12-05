@@ -1,0 +1,33 @@
+lineage,version,announced_date,source_url,source_name,notes
+GPT,GPT-3,2020-05-28,https://arxiv.org/abs/2005.14165,"Brown et al., Language Models are Few-Shot Learners",Paper date. 175B-parameter model.
+GPT,ChatGPT / GPT-3.5 series,2022-11-30,https://openai.com/index/chatgpt/,"OpenAI, Introducing ChatGPT","Public ChatGPT launch. OpenAI described the underlying family as the GPT-3.5 series in contemporaneous materials; use this date for the public chat debut, not for a separately versioned API SKU."
+GPT,GPT-4,2023-03-14,https://openai.com/index/gpt-4-research/,"OpenAI, GPT-4",Released via ChatGPT and API (waitlist).
+GPT,GPT-4o,2024-05-13,https://openai.com/index/gpt-4o-and-more-tools-to-chatgpt-free/,"OpenAI, Introducing GPT-4o","Flagship multimodal model; rollout to Plus, Team, and Free with limits."
+GPT,GPT-5,2025-08-07,https://openai.com/index/introducing-gpt-5/,"OpenAI, Introducing GPT-5","New default in ChatGPT, rolling out that day to Plus, Pro, Team, and Free users."
+GPT,GPT-6 Astra,2026-09-03,https://openai.com/index/safety-overview-gpt-6-astra/,"OpenAI, Safety overview: GPT-6 Astra","“Today, we are releasing GPT-6 Astra.” Model post: https://openai.com/index/gpt-6-astra/. GPT-6 with Intelligent UI was later rolled out more broadly on 7 Oct 2026 (https://openai.com/index/gpt-6-for-everyone/)."
+Claude,Claude 1,2023-03-14,https://www.anthropic.com/news/introducing-claude,"Anthropic, Introducing Claude",Claude and Claude Instant offered more broadly after a closed alpha.
+Claude,Claude 2,2023-07-11,https://www.anthropic.com/news/claude-2,"Anthropic, Claude 2",API and public beta at claude.ai in the US and UK.
+Claude,Claude 3,2024-03-04,https://www.anthropic.com/news/claude-3-family,"Anthropic, Introducing the next generation of Claude","Haiku, Sonnet, and Opus. Opus and Sonnet available that day on claude.ai and the API."
+Claude,Claude 3.5 Sonnet,2024-06-21,https://www.anthropic.com/news/claude-3-5-sonnet,"Anthropic, Claude 3.5 Sonnet",First model in the Claude 3.5 family.
+Claude,Claude 3.7 Sonnet,2025-02-24,https://www.anthropic.com/news/claude-3-7-sonnet,"Anthropic, Claude 3.7 Sonnet and Claude Code",Described as Anthropic’s first hybrid reasoning model.
+Claude,Claude 4,2025-05-22,https://www.anthropic.com/news/claude-4,"Anthropic, Introducing Claude 4",Claude Opus 4 and Claude Sonnet 4.
+Gemini,Gemini 1.0,2023-12-06,https://blog.google/innovation-and-ai/technology/ai/google-gemini-ai/,"Google, Introducing Gemini","Gemini 1.0 Ultra, Pro, and Nano. Distinct from the earlier Bard app launch."
+Gemini,Gemini 1.5,2024-02-15,https://blog.google/innovation-and-ai/products/google-gemini-next-generation-model-february-2024/,"Google, Gemini 1.5",1.5 Pro announced for early testing / limited preview.
+Gemini,Gemini 2.0,2024-12-11,https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-ai-update-december-2024/,"Google, Introducing Gemini 2.0","First model in the 2.0 family: experimental Gemini 2.0 Flash, available that day to Gemini users."
+Gemini,Gemini 2.5,2025-03-25,https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-model-thinking-updates-march-2025/,"Google, Gemini 2.5",2.5 Pro Experimental. Page notes a last update of 26 Mar 2025.
+Gemini,Gemini 3,2025-11-18,https://blog.google/products-and-platforms/products/gemini/gemini-3/,"Google, Gemini 3","Gemini 3 Pro in preview, shipping that day in the Gemini app, AI Mode, AI Studio, Vertex AI, and Antigravity."
+Grok,Grok-1,2023-11-03,https://x.ai/news/grok,"xAI, Announcing Grok",Official announcement post is undated in the body. xAI’s later posts say Grok-1 was announced in November 2023. The 3 Nov 2023 day is the date widely attached to this post on the company news timeline; treat the month as solid and the day as timeline-dated rather than printed in the article.
+Grok,Grok-2,2024-08-13,https://x.ai/news/grok-2,"xAI, Grok-2 Beta Release",Date as listed on https://x.ai/news for this post.
+Grok,Grok 3,2025-02-19,https://x.ai/news/grok-3,"xAI, Grok 3 Beta",Date as listed on https://x.ai/news for this post (Grok 3 Beta).
+Grok,Grok 4,2025-07-09,https://x.ai/news/grok-4,"xAI, Grok 4",Date as listed on https://x.ai/news for this post.
+Grok,Grok 4.5,2026-07-16,https://x.ai/news,"xAI news index, Introducing Grok 4.5",Index listing dated 16 Jul 2026. Use the dedicated post URL if citing formally once confirmed.
+Llama,LLaMA (Llama 1),2023-02-24,https://ai.meta.com/blog/large-language-model-Llama-meta-ai/,"Meta, Introducing LLaMA","7B, 13B, 33B, and 65B research-license models."
+Llama,Llama 2,2023-07-18,https://ai.meta.com/blog/llama-2/,"Meta, Llama 2","Open-sourced for research and commercial use, with Microsoft as preferred partner."
+Llama,Llama 3,2024-04-18,https://ai.meta.com/blog/meta-Llama-3/,"Meta, Introducing Meta Llama 3",8B and 70B pretrained and instruction-tuned models.
+Llama,Llama 3.1,2024-07-23,https://ai.meta.com/blog/meta-llama-3-1/,"Meta, Introducing Llama 3.1",Adds Llama 3.1 405B and upgraded 8B/70B models.
+Llama,Llama 4,2025-04-05,https://ai.meta.com/blog/llama-4-Multimodal-intelligence/,"Meta, The Llama 4 herd","Llama 4 Scout and Llama 4 Maverick released; Behemoth previewed, not released that day."
+DeepSeek,DeepSeek-V2,2024-05-06,https://arxiv.org/abs/2405.04434,DeepSeek-V2 paper; company announcement reported 6 May 2024,Paper abstract introduces DeepSeek-V2 (236B MoE). Chinese company announcements dated 6 May 2024. arXiv listing is 2405.04434. Prefer DeepSeek’s own news URL if one is being archived.
+DeepSeek,DeepSeek-V3,2024-12-26,https://www.deepseek.com/en/news/deepseek-v3/,"DeepSeek, Introducing DeepSeek-V3","Official news page dated December 26, 2024. 671B MoE / 37B active, per that post."
+DeepSeek,DeepSeek-R1,2025-01-20,https://www.deepseek.com/en/news/deepseek-r1/,"DeepSeek, DeepSeek-R1 Release","Official news page dated January 20, 2025."
+DeepSeek,DeepSeek-V4 Preview,2026-04-24,https://api-docs.deepseek.com/news/news260424/,"DeepSeek API docs, V4 Preview Release",URL slug news260424 implies 24 Apr 2026. Confirm the printed date on the page when citing formally.
+DeepSeek,DeepSeek-V4.1-Flash,2026-09-10,https://www.deepseek.com/en/news/,DeepSeek Research & News index,"Index entry: 10 Sep 2026, Introducing DeepSeek-V4.1-Flash."
